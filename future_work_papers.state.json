@@ -1,0 +1,189 @@
+{
+  "categories": {
+    "physics.acc-ph": {
+      "start": 2600,
+      "page": 13,
+      "old_pages_in_row": 0
+    },
+    "physics.ao-ph": {
+      "start": 1400,
+      "page": 7,
+      "old_pages_in_row": 0
+    },
+    "physics.ed-ph": {
+      "start": 1600,
+      "page": 8,
+      "old_pages_in_row": 0
+    },
+    "physics.flu-dyn": {
+      "start": 200,
+      "page": 1,
+      "old_pages_in_row": 0
+    },
+    "physics.gen-ph": {
+      "start": 2800,
+      "page": 14,
+      "old_pages_in_row": 0
+    },
+    "physics.geo-ph": {
+      "start": 200,
+      "page": 1,
+      "old_pages_in_row": 0
+    },
+    "physics.hist-ph": {
+      "start": 1200,
+      "page": 6,
+      "old_pages_in_row": 0
+    },
+    "physics.ins-det": {
+      "start": 1200,
+      "page": 6,
+      "old_pages_in_row": 0
+    },
+    "physics.med-ph": {
+      "start": 200,
+      "page": 1,
+      "old_pages_in_row": 0
+    },
+    "physics.optics": {
+      "start": 1600,
+      "page": 8,
+      "old_pages_in_row": 0
+    },
+    "physics.plasm-ph": {
+      "start": 200,
+      "page": 1,
+      "old_pages_in_row": 0
+    },
+    "physics.pop-ph": {
+      "start": 2000,
+      "page": 10,
+      "old_pages_in_row": 2
+    },
+    "physics.soc-ph": {
+      "start": 4800,
+      "page": 24,
+      "old_pages_in_row": 0
+    },
+    "physics.space-ph": {
+      "start": 4400,
+      "page": 22,
+      "old_pages_in_row": 0
+    },
+    "quant-ph": {
+      "start": 200,
+      "page": 1,
+      "old_pages_in_row": 0
+    },
+    "hep-ph": {
+      "start": 1200,
+      "page": 6,
+      "old_pages_in_row": 0
+    },
+    "hep-ex": {
+      "start": 2400,
+      "page": 12,
+      "old_pages_in_row": 0
+    },
+    "hep-th": {
+      "start": 2000,
+      "page": 10,
+      "old_pages_in_row": 0
+    },
+    "cond-mat.dis-nn": {
+      "start": 4000,
+      "page": 20,
+      "old_pages_in_row": 0
+    },
+    "cond-mat.mes-hall": {
+      "start": 600,
+      "page": 3,
+      "old_pages_in_row": 0
+    },
+    "cond-mat.mtrl-sci": {
+      "start": 200,
+      "page": 1,
+      "old_pages_in_row": 0
+    },
+    "cond-mat.other": {
+      "start": 2000,
+      "page": 10,
+      "old_pages_in_row": 0
+    },
+    "cond-mat.quant-gas": {
+      "start": 3200,
+      "page": 16,
+      "old_pages_in_row": 0
+    },
+    "cond-mat.soft": {
+      "start": 200,
+      "page": 1,
+      "old_pages_in_row": 0
+    },
+    "cond-mat.stat-mech": {
+      "start": 800,
+      "page": 4,
+      "old_pages_in_row": 0
+    },
+    "cond-mat.str-el": {
+      "start": 400,
+      "page": 2,
+      "old_pages_in_row": 0
+    },
+    "cond-mat.supr-con": {
+      "start": 1600,
+      "page": 8,
+      "old_pages_in_row": 0
+    },
+    "astro-ph.CO": {
+      "start": 2600,
+      "page": 13,
+      "old_pages_in_row": 0
+    },
+    "astro-ph.EP": {
+      "start": 1000,
+      "page": 5,
+      "old_pages_in_row": 0
+    },
+    "astro-ph.GA": {
+      "start": 2800,
+      "page": 14,
+      "old_pages_in_row": 0
+    },
+    "astro-ph.HE": {
+      "start": 400,
+      "page": 2,
+      "old_pages_in_row": 0
+    },
+    "astro-ph.IM": {
+      "start": 1800,
+      "page": 9,
+      "old_pages_in_row": 0
+    },
+    "astro-ph.SR": {
+      "start": 200,
+      "page": 1,
+      "old_pages_in_row": 0
+    },
+    "gr-qc": {
+      "start": 200,
+      "page": 1,
+      "old_pages_in_row": 0
+    },
+    "math-ph": {
+      "start": 200,
+      "page": 1,
+      "old_pages_in_row": 0
+    },
+    "nucl-ex": {
+      "start": 200,
+      "page": 1,
+      "old_pages_in_row": 0
+    },
+    "nucl-th": {
+      "start": 200,
+      "page": 1,
+      "old_pages_in_row": 0
+    }
+  }
+}
